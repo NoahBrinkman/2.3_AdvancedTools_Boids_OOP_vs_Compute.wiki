@@ -1,0 +1,2 @@
+The difference driving these Boids through standard Object oriented programming or a compute shader has to do with what part of your computers hardware you're targeting.
+OOP targets the computers CPU, this means it _should_ be faster with doing tasks serially (one at a time) whereas a compute shader targets the computers GPU, which speciallizes in doing multiple tasks parallel from each other.
