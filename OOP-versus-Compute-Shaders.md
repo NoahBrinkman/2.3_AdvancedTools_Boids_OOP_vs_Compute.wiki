@@ -7,6 +7,7 @@ Within this I will log the average delta time or seconds between each frame to c
 
 ## Test results
 Expected test result: Compute shadeded boids will outperform the OOP at every evel
+
 Actual result: 
 ![Result graph](https://i.imgur.com/T3DTJ4T.png)
 Within this graph you can see that on the whole compute shaded boids seemed to outperform OOPs both in terms of how many could fit on the screen without causing a crash as well as keeping a low deltatime during the test. 
