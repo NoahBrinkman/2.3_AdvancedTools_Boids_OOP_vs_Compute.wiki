@@ -16,5 +16,6 @@ These 3 rules create a naturally behaving flock of flying objects. Apart form be
 
 Within this project I have used two seperate boid projects:
 -[Sebastian lagues boids](https://github.com/SebLague/Boids/tree/master)
+
 -[Anuj Shresta's unity boids](https://blog.yarsalabs.com/flock-simulation-using-boids-in-unity/)
 
