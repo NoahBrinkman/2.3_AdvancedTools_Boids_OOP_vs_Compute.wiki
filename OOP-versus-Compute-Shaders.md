@@ -1,5 +1,5 @@
 
-##Testing Conditions
+## Testing Conditions
 Each of these testing scenarios were run over 10 second periods, on an Asus zephyrus g14 ( AMD Ryzen 7 5800HS with an NVIDIA GeForce RTX 3060 Laptop GPU with 6gh of Vram).
 With this test I started with a 'clean' run of 0 boid objects within the scene.
 After this I started with 10 and doubled from there.
