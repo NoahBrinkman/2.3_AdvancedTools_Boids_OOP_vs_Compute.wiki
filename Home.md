@@ -15,7 +15,8 @@ These 3 rules create a naturally behaving flock of flying objects. Apart form be
 
 
 ## Why boids?
-
+Boids are a good measurement of comparing OOP versus a compute shader because they rely heavily on mathematical formulas that can be used on the CPU aswell as the GPU. This allows for a fair comparison of the performance of OOP and compute shader. There are also a lot of interchangable variables within these algorithms meaning I can test out a lot of different scenarios that might impact the performance. Because of this I believe that boids are the most optimal way of testing OOP versus a compute shading. 
+[Source](https://direct.mit.edu/isal/proceedings/alif2016/28/322/99426)
 
 Within this project I have used two seperate boid projects:
 
