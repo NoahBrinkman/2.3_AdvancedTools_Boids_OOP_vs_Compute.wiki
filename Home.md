@@ -14,6 +14,9 @@ These 3 rules create a naturally behaving flock of flying objects. Apart form be
 [[Source]](https://www.red3d.com/cwr/boids/)
 
 
+## Why boids?
+
+
 Within this project I have used two seperate boid projects:
 
 -[Sebastian lagues boids](https://github.com/SebLague/Boids/tree/master)
